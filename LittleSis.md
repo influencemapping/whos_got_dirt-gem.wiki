@@ -13,7 +13,7 @@ The endpoints are listed in the same order as in the [API documentation](http://
 * `/entity/ID/lists`
 * `/entity/ID/child-orgs`
 * `/entity/ID/images`
-* **`/entities`**
+* **`/entities`** ✔
 * `/entities/SCHEME/ID`
 * `/entities/chains/ID;ID`
 
@@ -28,7 +28,7 @@ The endpoints are listed in the same order as in the [API documentation](http://
 
 * `/list/ID`
 * `/list/ID/entities`
-* **`/lists`**
+* **`/lists`** ✔
 
 ## [References](http://api.littlesis.org/documentation#references)
 
